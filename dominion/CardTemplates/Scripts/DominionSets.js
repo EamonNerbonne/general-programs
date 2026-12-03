@@ -877,5 +877,74 @@ var DominionSets = [
       	Type: "Sc"
       }
   	]
+  }, {
+  	Name: { English: "Guilds", German: "", Dutch: "", French: "" },
+  	Cards: [
+      {
+      	Name: { English: "Candlestick Maker", German: "", Dutch: "", French: "" },
+      	Price: "2",
+      	Type: "a"
+      }, 
+	  {
+      	Name: { English: "Stonemason", German: "", Dutch: "", French: "" },
+      	Price: "2+",
+      	Type: "a"
+      },
+	  {
+      	Name: { English: "Doctor", German: "", Dutch: "", French: "" },
+      	Price: "3+",
+      	Type: "a"
+      },
+	  {
+      	Name: { English: "Masterpiece", German: "", Dutch: "", French: "" },
+      	Price: "3+",
+      	Type: "t"
+      },
+	  {
+      	Name: { English: "Advisor", German: "", Dutch: "", French: "" },
+      	Price: "4",
+      	Type: "a"
+      },
+	  {
+      	Name: { English: "Plaza", German: "", Dutch: "", French: "" },
+      	Price: "4",
+      	Type: "a"
+      },
+	  {
+      	Name: { English: "Taxman", German: "", Dutch: "", French: "" },
+      	Price: "4",
+      	Type: "ak"
+      },
+	  {
+      	Name: { English: "Herald", German: "", Dutch: "", French: "" },
+      	Price: "4+",
+      	Type: "a"
+      },
+	  {
+      	Name: { English: "Baker", German: "", Dutch: "", French: "" },
+      	Price: "5",
+      	Type: "a"
+      },
+	  {
+      	Name: { English: "Butcher", German: "", Dutch: "", French: "" },
+      	Price: "5",
+      	Type: "a"
+      },
+	  {
+      	Name: { English: "Journeyman", German: "", Dutch: "", French: "" },
+      	Price: "5",
+      	Type: "a"
+      },
+	  {
+      	Name: { English: "Merchant Guild", German: "", Dutch: "", French: "" },
+      	Price: "5",
+      	Type: "a"
+      },
+	  {
+      	Name: { English: "Soothsayer", German: "", Dutch: "", French: "" },
+      	Price: "5",
+      	Type: "ak"
+      },
+  	]
   }
 ]

@@ -34,10 +34,10 @@ Array.prototype.bind = function (mapper) {
 		Set.Cards.forEach(function (card) {
 			card.translatedName = ko.computed(function () { return card.Name[lang()] || "??" + card.Name.English; });
 			card.Set = Set;
-			var priceMatch = card.Price.match(/^(\d+)(P?)$/);
+			var priceMatch = card.Price.match(/^(\d+)([P+]*)$/);
 			card.CoinPrice = priceMatch && priceMatch[1];
-			card.PotionPrice = priceMatch && priceMatch[2].replace('P', '▲') || "";
-			card.OtherPrice = !priceMatch && card.Price || "";
+			card.PotionPrice = priceMatch && priceMatch[2].replace('P', '⚗️') || "";
+			card.OtherPrice = !priceMatch ? card.Price : "";
 			card.CssClasses = card.Type.split("").map(function (letter) {
 				return cardClasses[letter] + "-card";
 			}).join(" ");
